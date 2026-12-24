@@ -20,7 +20,7 @@
 
   <div class="passo" data-passo="1">
     <h1>O Papai Noel falando com a sua criança, pelo nome</h1>
-    <p>Um vídeo feito só pra ela, pra assistir ainda hoje.</p>
+    <p data-depois="Um vídeo feito só pra ela, com tudo o que você contar.">Um vídeo feito só pra ela, pra assistir ainda hoje.</p>
     <p class="pergunta">O vídeo é pra um menino ou uma menina?</p>
     <div class="escolha">
       <button type="button" data-genero="o">Menino</button>
@@ -93,7 +93,7 @@
 </section>
 
 <main id="oferta" hidden>
-  <p class="faixa" data-prazo>Pedidos até as 16h, com entrega ainda hoje</p>
+  <p class="faixa" data-depois="Pronto em até 24 horas, no seu WhatsApp">Pedidos até as 16h chegam ainda hoje</p>
 
   <section class="bloco topo">
     <h1><span class="nome" data-nome></span> vai ganhar um recado do Papai Noel</h1>
@@ -116,7 +116,7 @@
 
   <section class="bloco">
     <h2>Uma carta escrita pra <span data-ele></span></h2>
-    <p>Pra imprimir e deixar embaixo da árvore hoje à noite.</p>
+    <p data-depois="Pra imprimir, ler junto e guardar.">Pra imprimir e deixar embaixo da árvore hoje à noite.</p>
     <div class="papel carta">
       <img loading="lazy" src="/img/carta.webp" alt="Carta do Papai Noel com lacre de cera vermelho">
       <div>
@@ -173,7 +173,7 @@
 
   <section class="cena">
     <img loading="lazy" src="/img/assistindo.webp" alt="Criança sentada no tapete assistindo ao vídeo do Papai Noel no tablet">
-    <div><h2>Ainda hoje, na sua casa</h2><p>É só mostrar a tela e ver a reação.</p></div>
+    <div><h2 data-depois="O Papai Noel na sua casa">Ainda hoje, na sua casa</h2><p>É só mostrar a tela e ver a reação.</p></div>
   </section>
 
   <section class="bloco">
@@ -181,7 +181,7 @@
     <ol class="passos">
       <li><strong>Na hora:</strong> os 6 presentes chegam no seu e-mail assim que o pagamento cai.</li>
       <li><strong>Em seguida:</strong> a gente começa a fazer o vídeo com o que você contou.</li>
-      <li><strong>Ainda hoje:</strong> vídeo, música, carta e certificado chegam no seu WhatsApp.</li>
+      <li><strong data-depois="Em até 24 horas:">Ainda hoje:</strong> vídeo, música, carta e certificado chegam no seu WhatsApp.</li>
     </ol>
     <h2 class="depois">Dúvidas</h2>
     <details><summary>É o Papai Noel de verdade?</summary><p>Pra criança, é. Pra você: o vídeo e a música são feitos com inteligência artificial e conferidos por gente antes do envio.</p></details>
@@ -197,7 +197,6 @@
 <script src="/dados.js"></script>
 <script>
 (function(){
-  var FIM = new Date('2026-12-24T16:00:00-03:00');
   var d = Kit.ler(), quiz = document.getElementById('quiz'), oferta = document.getElementById('oferta');
   var $ = function(id){ return document.getElementById(id); };
 
@@ -267,14 +266,7 @@
     barra.hidden = oferta.hidden || primeiro.getBoundingClientRect().bottom > 0 || (r.top < innerHeight * .8 && r.bottom > 0);
   }, { passive: true });
 
-  function prazo(){
-    if(new Date() < FIM) return;
-    document.querySelector('[data-prazo]').textContent = 'Os pedidos de Natal foram encerrados';
-    document.querySelectorAll('[data-comprar]').forEach(function(a){
-      a.setAttribute('aria-disabled','true'); a.removeAttribute('href'); a.textContent = 'Pedidos encerrados';
-    });
-  }
-  prazo(); setInterval(prazo, 30000);
+  Kit.prazo(); setInterval(Kit.prazo, 30000);
   if(d.nome && d.whatsapp && location.hash === '#kit') mostrarOferta();
 })();
 </script>

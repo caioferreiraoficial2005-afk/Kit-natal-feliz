@@ -15,12 +15,13 @@
     <h1 id="titulo">Falta um passo pro Papai Noel gravar</h1>
     <p id="texto">Manda os dados da criança pra gente no WhatsApp. É com eles que o vídeo, a música, a carta e o certificado são feitos.</p>
     <a class="botao" id="enviar" href="https://wa.me/5582981401405">Avisar pelo WhatsApp</a>
-    <p class="nota">Os presentes já estão no seu e-mail. O kit com o nome chega no seu WhatsApp ainda hoje.</p>
+    <p class="nota">Os presentes já estão no seu e-mail. O kit com o nome chega no seu WhatsApp <span data-depois="em até 24 horas">ainda hoje</span>.</p>
   </div>
 </section>
 <script src="/dados.js"></script>
 <script>
 (function(){
+  Kit.prazo();
   var d = Kit.ler(), msg = 'Oi! Acabei de comprar o Kit do Papai Noel. O nome da criança é: ';
   if(d.nome && d.whatsapp){
     document.getElementById('titulo').textContent = 'Falta um passo pro vídeo d' + d.g + ' ' + d.nome;

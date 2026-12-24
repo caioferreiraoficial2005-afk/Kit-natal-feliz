@@ -9,6 +9,11 @@ var Kit = (function(){
   }
   return {
     whatsapp: '5582981401405',
+    // depois das 16h de 24/12 a venda continua, e a promessa de entrega vira "em até 24 horas"
+    prazo: function(){
+      if(new Date() < new Date('2026-12-24T16:00:00-03:00')) return;
+      document.querySelectorAll('[data-depois]').forEach(function(e){ e.textContent = e.dataset.depois; });
+    },
     ler: function(){ try { return JSON.parse(localStorage.getItem(CHAVE)) || {}; } catch(e){ return memoria; } },
     salvar: function(d){ memoria = d; try { localStorage.setItem(CHAVE, JSON.stringify(d)); } catch(e){} },
     nome: function(n){
