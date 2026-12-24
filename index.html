@@ -29,7 +29,7 @@
   </div>
 
   <form class="passo" data-passo="2" hidden novalidate>
-    <div class="marcador"><i class="on"></i><i class="on"></i><i></i></div>
+    <div class="marcador"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div>
     <h2>Como <span data-ele></span> se chama?</h2>
     <label for="nome">Nome, do jeito que o Papai Noel deve falar</label>
     <input id="nome" maxlength="24" autocomplete="off" autocapitalize="words">
@@ -41,15 +41,52 @@
   </form>
 
   <form class="passo" data-passo="3" hidden novalidate>
-    <div class="marcador"><i class="on"></i><i class="on"></i><i class="on"></i></div>
-    <h2>O que o Papai Noel precisa saber sobre <span data-nome></span>?</h2>
-    <label for="presentes">O que <span data-ele></span> pediu de Natal</label>
-    <textarea id="presentes" maxlength="180" placeholder="Ex.: uma bicicleta e um quebra-cabeça"></textarea>
-    <label for="conquista">Uma coisa boa que <span data-ele></span> fez este ano</label>
-    <textarea id="conquista" maxlength="180" placeholder="Ex.: aprendeu a ler"></textarea>
-    <label for="promessa">O que o Papai Noel pode prometer (opcional)</label>
-    <input id="promessa" maxlength="120" autocomplete="off" placeholder="Ex.: que deixou um presente na árvore">
-    <p class="erro" hidden>Conta o pedido e a coisa boa do ano pra continuar.</p>
+    <div class="marcador"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+    <h2>O que <span data-nome></span> conquistou este ano?</h2>
+    <p>Pode marcar até 3. O Papai Noel vai falar disso.</p>
+    <div class="chips" data-grupo="conquistas"><button type="button" aria-pressed="false" data-v="Aprendeu a ler">Aprendeu a ler</button><button type="button" aria-pressed="false" data-v="Aprendeu a escrever o nome">Aprendeu a escrever o nome</button><button type="button" aria-pressed="false" data-v="Foi bem na escola">Foi bem na escola</button><button type="button" aria-pressed="false" data-v="Aprendeu a andar de bicicleta">Aprendeu a andar de bicicleta</button><button type="button" aria-pressed="false" data-v="Aprendeu a nadar">Aprendeu a nadar</button><button type="button" aria-pressed="false" data-v="Largou a fralda">Largou a fralda</button><button type="button" aria-pressed="false" data-v="Largou a chupeta">Largou a chupeta</button><button type="button" aria-pressed="false" data-v="Passou a dormir sozinh{g}">Passou a dormir sozinh<span data-g></span></button><button type="button" aria-pressed="false" data-v="Ajudou em casa">Ajudou em casa</button><button type="button" aria-pressed="false" data-v="Cuidou do irmão ou da irmã">Cuidou do irmão ou da irmã</button><button type="button" aria-pressed="false" data-v="Fez novos amigos">Fez novos amigos</button><button type="button" aria-pressed="false" data-v="Venceu um medo">Venceu um medo</button></div>
+    <label for="outra">Outra conquista (opcional)</label>
+    <input id="outra" maxlength="70" autocomplete="off" placeholder="Ex.: ganhou medalha no judô">
+    <p class="erro" hidden>Marca uma conquista ou escreve outra.</p>
+    <button class="botao">Continuar</button>
+    <button type="button" class="voltar">Voltar</button>
+  </form>
+
+  <form class="passo" data-passo="4" hidden novalidate>
+    <div class="marcador"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+    <h2>Como <span data-nome></span> é?</h2>
+    <p>Pode marcar até 3.</p>
+    <div class="chips" data-grupo="jeito"><button type="button" aria-pressed="false" data-v="Carinhos{g}">Carinhos<span data-g></span></button><button type="button" aria-pressed="false" data-v="Brincalh{ao}">Brincalh<span data-ao></span></button><button type="button" aria-pressed="false" data-v="Curios{g}">Curios<span data-g></span></button><button type="button" aria-pressed="false" data-v="Corajos{g}">Corajos<span data-g></span></button><button type="button" aria-pressed="false" data-v="Educad{g}">Educad<span data-g></span></button><button type="button" aria-pressed="false" data-v="Estudios{g}">Estudios<span data-g></span></button><button type="button" aria-pressed="false" data-v="Engraçad{g}">Engraçad<span data-g></span></button><button type="button" aria-pressed="false" data-v="Tímid{g}">Tímid<span data-g></span></button><button type="button" aria-pressed="false" data-v="Arteir{g}">Arteir<span data-g></span></button><button type="button" aria-pressed="false" data-v="Obediente">Obediente</button></div>
+    <p class="pergunta">Quer que o Papai Noel dê um conselho?</p>
+    <div class="chips" data-grupo="conselho" data-um><button type="button" aria-pressed="false" data-v="Não precisa">Não precisa</button><button type="button" aria-pressed="false" data-v="Obedecer mais">Obedecer mais</button><button type="button" aria-pressed="false" data-v="Dormir mais cedo">Dormir mais cedo</button><button type="button" aria-pressed="false" data-v="Comer melhor">Comer melhor</button><button type="button" aria-pressed="false" data-v="Largar o celular">Largar o celular</button><button type="button" aria-pressed="false" data-v="Dividir os brinquedos">Dividir os brinquedos</button><button type="button" aria-pressed="false" data-v="Estudar mais">Estudar mais</button></div>
+    <p class="erro" hidden>Marca pelo menos um jeito d<span data-ele></span>.</p>
+    <button class="botao">Continuar</button>
+    <button type="button" class="voltar">Voltar</button>
+  </form>
+
+  <form class="passo" data-passo="5" hidden novalidate>
+    <div class="marcador"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+    <h2>O que <span data-nome></span> pediu de Natal?</h2>
+    <label for="presentes">Os presentes da cartinha</label>
+    <input id="presentes" maxlength="150" autocomplete="off" placeholder="Ex.: uma bicicleta e um quebra-cabeça">
+    <p class="pergunta">O que o Papai Noel pode dizer?</p>
+    <div class="chips" data-grupo="promessa" data-um><button type="button" aria-pressed="false" data-v="Que vai levar tudo">Que vai levar tudo</button><button type="button" aria-pressed="false" data-v="Que vai levar alguns, sem dizer quais">Que vai levar alguns, sem dizer quais</button><button type="button" aria-pressed="false" data-v="Que leu o pedido, sem prometer">Que leu o pedido, sem prometer</button></div>
+    <label for="recado">Quer contar mais alguma coisa? (opcional)</label>
+    <textarea id="recado" maxlength="280" placeholder="Ex.: o nome do cachorro, do irmão, o que mais ama fazer"></textarea>
+    <p class="erro" hidden>Conta o pedido e marca o que ele pode dizer.</p>
+    <button class="botao">Continuar</button>
+    <button type="button" class="voltar">Voltar</button>
+  </form>
+
+  <form class="passo" data-passo="6" hidden novalidate>
+    <div class="marcador"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+    <h2>Pra onde a gente manda o kit d<span data-g></span> <span data-nome></span>?</h2>
+    <label for="responsavel">Seu nome</label>
+    <input id="responsavel" maxlength="60" autocomplete="name">
+    <label for="whatsapp">Seu WhatsApp, com DDD</label>
+    <input id="whatsapp" type="tel" inputmode="tel" maxlength="16" autocomplete="tel-national" placeholder="(82) 99999-9999">
+    <p class="erro" hidden>Confere seu nome e o número com DDD.</p>
+    <p class="nota">Usamos esses dados só pra fazer e entregar o kit. Eles são apagados em até 30 dias.</p>
     <button class="botao">Ver o kit</button>
     <button type="button" class="voltar">Voltar</button>
   </form>
@@ -124,7 +161,7 @@
     <h2>Como você recebe</h2>
     <ol class="passos">
       <li><strong>Na hora:</strong> os presentes chegam no seu e-mail assim que o pagamento cai.</li>
-      <li><strong>Em seguida:</strong> você confirma os dados d<span data-g></span> <span data-nome></span> com a gente pelo WhatsApp.</li>
+      <li><strong>Em seguida:</strong> a gente começa a fazer o kit d<span data-g></span> <span data-nome></span> com o que você contou.</li>
       <li><strong>Ainda hoje:</strong> o vídeo, a música, a carta e o certificado chegam no seu WhatsApp.</li>
     </ol>
   </section>
@@ -138,7 +175,7 @@
     <a class="botao" style="margin-top:28px" data-comprar href="https://pay.cakto.com.br/37m7km2">Quero o kit por R$ 37</a>
     <button type="button" class="voltar" style="color:var(--cinza)" data-refazer>Mudar os dados da criança</button>
   </section>
-  <footer>Kit do Papai Noel, por Caio Freitas. Dúvidas no WhatsApp (82) 98140-1405.<br>Os dados da criança ficam só no seu aparelho até você enviar pelo WhatsApp.</footer>
+  <footer>Kit do Papai Noel, por Caio Freitas. Dúvidas no WhatsApp (82) 98140-1405.<br>Os dados da criança são usados só pra fazer o kit e apagados em até 30 dias.</footer>
 </main>
 
 <script src="/dados.js"></script>
@@ -160,25 +197,48 @@
   document.querySelectorAll('[data-genero]').forEach(function(b){
     b.onclick = function(){ d.g = b.dataset.genero; Kit.salvar(d); passo(2); };
   });
-  document.querySelector('form[data-passo="2"]').onsubmit = function(e){
-    e.preventDefault();
+  function marcados(g){ return [].map.call(document.querySelectorAll('[data-grupo="' + g + '"] [aria-pressed=true]'), function(b){ return b.dataset.v; }); }
+  document.querySelectorAll('.chips').forEach(function(grupo){
+    var g = grupo.dataset.grupo, um = 'um' in grupo.dataset, salvos = [].concat(d[g] || []);
+    grupo.querySelectorAll('button').forEach(function(b){
+      b.setAttribute('aria-pressed', salvos.indexOf(b.dataset.v) > -1);
+      b.onclick = function(){
+        var ligado = b.getAttribute('aria-pressed') === 'true';
+        if(um) grupo.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', false); });
+        else if(!ligado && marcados(g).length >= 3) return;
+        b.setAttribute('aria-pressed', !ligado);
+        grupo.closest('form').querySelector('.erro').hidden = true;
+      };
+    });
+  });
+  function validar(n, ler){
+    document.querySelector('form[data-passo="' + n + '"]').onsubmit = function(e){
+      e.preventDefault();
+      var ok = ler(); this.querySelector('.erro').hidden = !!ok;
+      if(!ok) return;
+      Kit.salvar(d);
+      if(n < 6) return passo(n + 1);
+      Kit.enviar(d); mostrarOferta();
+    };
+  }
+  validar(2, function(){
     var nome = $('nome').value.trim(), idade = $('idade').value.replace(/\D/g,'');
-    this.querySelector('.erro').hidden = !!(nome && idade);
-    if(!nome || !idade) return;
-    d.nome = Kit.nome(nome); d.idade = idade; Kit.salvar(d); passo(3);
-  };
-  document.querySelector('form[data-passo="3"]').onsubmit = function(e){
-    e.preventDefault();
-    d.presentes = $('presentes').value.trim(); d.conquista = $('conquista').value.trim(); d.promessa = $('promessa').value.trim();
-    var ok = d.presentes && d.conquista; this.querySelector('.erro').hidden = !!ok;
-    if(!ok) return;
-    Kit.salvar(d); mostrarOferta();
-  };
+    if(!nome || !idade || +idade > 17) return false;
+    d.nome = Kit.nome(nome); d.idade = idade; return true;
+  });
+  validar(3, function(){ d.conquistas = marcados('conquistas'); d.outra = $('outra').value.trim(); return d.conquistas.length || d.outra; });
+  validar(4, function(){ d.jeito = marcados('jeito'); d.conselho = marcados('conselho')[0] || 'Não precisa'; return d.jeito.length; });
+  validar(5, function(){ d.presentes = $('presentes').value.trim(); d.promessa = marcados('promessa')[0] || ''; d.recado = $('recado').value.trim(); return d.presentes && d.promessa; });
+  validar(6, function(){
+    d.responsavel = $('responsavel').value.trim(); d.whatsapp = $('whatsapp').value.replace(/\D/g,'').replace(/^55(?=\d{10,11}$)/,'');
+    return d.responsavel && /^\d{10,11}$/.test(d.whatsapp);
+  });
+  document.querySelectorAll('[data-comprar]').forEach(function(a){ a.addEventListener('click', function(){ if(a.hasAttribute('href')) Kit.enviar(d, true); }); });
   document.querySelectorAll('form .voltar').forEach(function(b){
     b.onclick = function(){ passo(+b.closest('form').dataset.passo - 1); };
   });
   document.querySelector('[data-refazer]').onclick = function(){ passo(1); };
-  ['nome','idade','presentes','conquista','promessa'].forEach(function(k){ if(d[k]) $(k).value = d[k]; });
+  ['nome','idade','outra','presentes','recado','responsavel','whatsapp'].forEach(function(k){ if(d[k]) $(k).value = d[k]; });
 
   document.querySelectorAll('.quiz input,.quiz textarea').forEach(function(c){ c.oninput = function(){ c.closest('form').querySelector('.erro').hidden = true; }; });
 
@@ -190,7 +250,7 @@
     });
   }
   prazo(); setInterval(prazo, 30000);
-  if(d.nome && d.conquista && location.hash === '#kit') mostrarOferta();
+  if(d.nome && d.whatsapp && location.hash === '#kit') mostrarOferta();
 })();
 </script>
 </body>
