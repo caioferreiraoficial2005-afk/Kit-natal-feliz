@@ -192,6 +192,8 @@
   }
   function mostrarOferta(){
     Kit.preencher(d); quiz.hidden = true; oferta.hidden = false;
+    // o código do pedido vai junto pro checkout, pra Cakto dizer qual pedido foi pago
+    document.querySelectorAll('[data-comprar][href]').forEach(function(x){ x.href = 'https://pay.cakto.com.br/37m7km2?sck=' + encodeURIComponent(d.id); });
     document.title = 'Kit do Papai Noel d' + d.g + ' ' + d.nome; scrollTo(0,0);
   }
   document.querySelectorAll('[data-genero]').forEach(function(b){
