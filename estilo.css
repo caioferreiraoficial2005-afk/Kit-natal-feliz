@@ -2,6 +2,7 @@
 @font-face{font-family:Manrope;font-weight:500;src:url(/fonts/manrope-latin-500-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Manrope;font-weight:700;src:url(/fonts/manrope-latin-700-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Manrope;font-weight:800;src:url(/fonts/manrope-latin-800-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"La Belle Aurore";src:url(/fonts/la-belle-aurore-latin-400-normal.woff2) format("woff2");font-display:swap}
 :root{--noite:#120b0a;--vermelho:#b5121b;--vermelho-esc:#8a0c13;--verde:#0f4a37;--ouro:#f2c14e;--tinta:#1d1514;--cinza:#6a5f5d;--linha:#e7e2e1}
 *{box-sizing:border-box;margin:0}
 [hidden]{display:none!important}
@@ -46,20 +47,24 @@ input:focus,textarea:focus{outline:0;border-color:var(--ouro)}
 .bloco h1{font-size:clamp(32px,8.8vw,44px)}
 .bloco h2{font-size:clamp(28px,7.4vw,36px)}
 .bloco>p{margin-top:12px;color:var(--cinza)}
+.bloco>p.legenda{margin-top:10px}
 .nome{color:var(--vermelho)}
 .video{position:relative;margin:24px auto 0;max-width:360px;background:var(--noite);border-radius:6px;overflow:hidden}
 .video video{width:100%;aspect-ratio:9/16;object-fit:cover}
 .legenda{margin-top:10px;text-align:center;font-size:14px;color:var(--cinza)}
-.papeis{background:var(--verde);color:#fff}
-.papeis .bloco>p{color:#d5e6df}
-.carta{margin-top:26px;padding:30px 24px;background:#fff;color:var(--tinta);border:10px solid;border-image:repeating-linear-gradient(135deg,var(--vermelho) 0 12px,#fff 12px 22px,var(--verde) 22px 34px,#fff 34px 44px) 10;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.carta h3{font-size:24px;color:var(--vermelho)}
-.carta p{margin-top:12px;font-size:16px}
-.carta .assina{font-family:"Young Serif",serif;font-size:21px;text-align:right;color:var(--verde)}
-.certificado{margin-top:26px;padding:34px 20px;background:#fff;color:var(--tinta);text-align:center;outline:2px solid #b98a1f;outline-offset:-14px;border:5px solid #b98a1f;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.certificado span{display:block;font-size:14px;color:var(--cinza)}
-.certificado h3{font-size:25px;color:#8d6712}
-.certificado b{display:block;margin:12px 0 6px;font:400 34px/1.1 "Young Serif",serif;color:var(--vermelho);overflow-wrap:anywhere}
+.papel{position:relative;container-type:inline-size;margin-top:20px}
+.papel img,.foto{width:100%;border-radius:4px}
+.foto{margin-top:20px}
+.papel>div{position:absolute}
+.carta>div{left:19%;right:18%;top:15%;height:57%;font-family:"La Belle Aurore",cursive;font-size:5.4cqw;line-height:1.42;color:#23233a}
+.carta p+p{margin-top:.55em}
+.carta p:last-child{text-align:right;color:#8a0c13}
+.certificado>div{left:19%;right:19%;top:22%;height:42%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.certificado small{font-size:3.3cqw;font-weight:700;color:#7d5c12}
+.certificado b{font:400 9cqw/1.1 "Young Serif",serif;color:#1d1514;margin:.18em 0 .22em;overflow-wrap:anywhere}
+.certificado span{font-size:3.1cqw;line-height:1.35;color:#514745}
+.depois{margin-top:52px}
+.depois+p{margin-top:12px;color:var(--cinza)}
 .lista{list-style:none;padding:0;margin-top:22px}
 .lista li{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:15px 0;border-bottom:1px solid var(--linha)}
 .lista strong{display:block;font-weight:800;line-height:1.3}

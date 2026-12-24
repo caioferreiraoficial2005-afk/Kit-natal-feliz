@@ -10,12 +10,17 @@ var Kit = (function(){
         return i && /^(de|da|do|das|dos|e)$/.test(w) ? w : w.charAt(0).toLocaleUpperCase('pt-BR') + w.slice(1);
       }).join(' ');
     },
+    curto: function(t){
+      t = t.replace(/[.!\s]+$/, '').replace(/\s+/g, ' ');
+      t = t.charAt(0).toLocaleLowerCase('pt-BR') + t.slice(1);
+      return t.length > 60 ? t.slice(0, 57).replace(/\s\S*$/, '') + '…' : t;
+    },
     preencher: function(d){
       var por = {
         '[data-nome]': d.nome || '',
         '[data-g]': d.g || 'o',
         '[data-ele]': d.g === 'a' ? 'ela' : 'ele',
-        '[data-conquista]': (d.conquista || '').replace(/[.!\s]+$/, '')
+        '[data-conquista]': Kit.curto(d.conquista || '')
       };
       Object.keys(por).forEach(function(s){
         document.querySelectorAll(s).forEach(function(el){ el.textContent = por[s]; });
