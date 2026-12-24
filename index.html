@@ -93,20 +93,30 @@
 </section>
 
 <main id="oferta" hidden>
-  <p class="faixa" data-prazo>Pedidos até as 16h de hoje, com entrega ainda hoje</p>
+  <p class="faixa" data-prazo>Pedidos até as 16h, com entrega ainda hoje</p>
 
-  <section class="bloco">
-    <h1>O Papai Noel vai mandar um recado pra <span class="nome" data-nome></span></h1>
-    <p>Chamando pelo nome, falando do que <span data-ele></span> pediu e do que fez de bom este ano.</p>
+  <section class="bloco topo">
+    <h1><span class="nome" data-nome></span> vai ganhar um recado do Papai Noel</h1>
+    <p>Um vídeo feito só pra <span data-ele></span>, com tudo o que você acabou de contar.</p>
     <div class="video">
       <video controls playsinline preload="none" poster="/img/exemplo-capa.jpg" src="/img/exemplo-bernardo.mp4"></video>
     </div>
-    <p class="legenda">Exemplo real: o vídeo que fizemos pro Bernardo. Aperta o play com som.</p>
+    <p class="legenda">Este é o vídeo que fizemos pro Bernardo. Assiste com som.</p>
+    <a class="botao" data-comprar href="https://pay.cakto.com.br/37m7km2">Quero o kit d<span data-g></span> <span data-nome></span> por R$&nbsp;37</a>
+    <p class="nota centro">Pagamento único, no Pix ou no cartão</p>
   </section>
 
-  <section class="bloco" style="padding-top:0">
-    <h2>Uma carta pra guardar</h2>
-    <p>Escrita pra <span data-nome></span>, pronta pra imprimir.</p>
+  <section class="fala">
+    <div class="bloco">
+      <h2>O que o Papai Noel vai falar pra <span data-nome></span></h2>
+      <blockquote data-fala></blockquote>
+      <p class="nota">Um exemplo, montado com as suas respostas. O vídeo tem uns 30 segundos.</p>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <h2>Uma carta escrita pra <span data-ele></span></h2>
+    <p>Pra imprimir e deixar embaixo da árvore hoje à noite.</p>
     <div class="papel carta">
       <img loading="lazy" src="/img/carta.webp" alt="Carta do Papai Noel com lacre de cera vermelho">
       <div>
@@ -115,67 +125,73 @@
         <p>Com carinho, Papai Noel</p>
       </div>
     </div>
-
     <h2 class="depois">O nome na Lista dos Bonzinhos</h2>
     <p>Um certificado pra imprimir e pendurar no quarto.</p>
     <div class="papel certificado">
       <img loading="lazy" src="/img/certificado.webp" alt="Certificado com borda e selo dourados">
       <div><small>Lista dos Bonzinhos 2026</small><b data-nome></b><span>foi uma criança de coração bom o ano inteiro</span></div>
     </div>
+  </section>
 
-    <h2 class="depois">E uma música com o nome</h2>
-    <p>Uma canção de Natal de 1 minuto, cantada pra <span data-nome></span>.</p>
-    <img class="foto" loading="lazy" src="/img/musica.webp" alt="Caixinha de música antiga e um sino de latão">
+  <section class="cena">
+    <img loading="lazy" src="/img/ouvindo.webp" alt="Criança de fones de ouvido escutando a música de Natal">
+    <div><h2>Uma música de Natal com o nome d<span data-ele></span></h2><p>Cantada, com 1 minuto, pra ouvir quantas vezes quiser.</p></div>
   </section>
 
   <section class="bloco">
-    <h2>Tudo o que <span class="nome" data-nome></span> vai ganhar</h2>
-    <img class="foto" loading="lazy" src="/img/kit.webp" alt="Celular com o vídeo do Papai Noel, carta lacrada e certificado">
-    <ul class="lista">
-      <li><div><strong>Vídeo do Papai Noel</strong><small>Uns 30 segundos, em alta qualidade, pra mostrar no celular ou na TV.</small></div><span class="preco">Com o nome</span></li>
-      <li><div><strong>Música de Natal</strong><small>Cantada, com 1 minuto, falando d<span data-g></span> <span data-nome></span>.</small></div><span class="preco">Com o nome</span></li>
-      <li><div><strong>Carta do Papai Noel</strong><small>Pra imprimir e deixar embaixo da árvore.</small></div><span class="preco">Com o nome</span></li>
-      <li><div><strong>Certificado da Lista dos Bonzinhos</strong><small>Pra imprimir e pendurar no quarto.</small></div><span class="preco">Com o nome</span></li>
-    </ul>
-
-    <h3 class="sub">E de presente, pra depois do Natal</h3>
-    <img class="presentes" loading="lazy" src="/img/presentes.webp" alt="Baralho 365 Noites com Jesus, historinhas para colorir, 50 perguntas e kit de brincadeiras">
-    <ul class="lista">
-      <li><div><strong>365 Noites com Jesus</strong><small>Uma cartinha de oração por noite, com 30 historinhas pra colorir, 50 perguntas sobre Deus e o kit de brincadeiras.</small></div><span class="preco"><s>R$ 27,90</s>Grátis</span></li>
-      <li><div><strong>O que Jesus faria?</strong><small>16 cartas pros momentos difíceis.</small></div><span class="preco"><s>R$ 9,90</s>Grátis</span></li>
-      <li><div><strong>Cartela de Estrelinhas</strong><small>Uma estrelinha por bom hábito.</small></div><span class="preco"><s>R$ 7,90</s>Grátis</span></li>
-    </ul>
-
-    <div class="caixa">
-      <p>Só os presentes custam R$ 45,70 separados.</p>
-      <p><b style="color:#fff">O kit inteiro d<span data-g></span> <span data-nome></span>, hoje:</b></p>
-      <div class="valor"><small>R$</small>37</div>
-      <p>Pagamento único, no Pix ou no cartão.</p>
-      <a class="botao" data-comprar href="https://pay.cakto.com.br/37m7km2">Quero o kit d<span data-g></span> <span data-nome></span></a>
-      <p class="nota">Produto digital. Nada chega pelo correio.</p>
-    </div>
-  </section>
-
-  <section class="bloco" style="padding-top:0">
-    <img class="foto" style="margin:0 0 28px" loading="lazy" src="/img/assistindo.webp" alt="Criança sentada no tapete assistindo ao vídeo do Papai Noel no tablet">
-    <h2>Como você recebe</h2>
-    <ol class="passos">
-      <li><strong>Na hora:</strong> os presentes chegam no seu e-mail assim que o pagamento cai.</li>
-      <li><strong>Em seguida:</strong> a gente começa a fazer o kit d<span data-g></span> <span data-nome></span> com o que você contou.</li>
-      <li><strong>Ainda hoje:</strong> o vídeo, a música, a carta e o certificado chegam no seu WhatsApp.</li>
+    <h2>E 6 presentes pra depois do Natal</h2>
+    <p>Chegam no seu e-mail na hora, pra ler no celular ou imprimir em casa.</p>
+    <img class="foto" loading="lazy" src="/img/presentes.webp" alt="Baralho 365 Noites com Jesus, livro de colorir, guia de perguntas, kit de brincadeiras e estrelinhas">
+    <ol class="seis">
+      <li><strong>365 Noites com Jesus</strong>Uma cartinha de oração por noite</li>
+      <li><strong>30 historinhas pra colorir</strong>Uma pra cada momento difícil</li>
+      <li><strong>50 perguntas sobre Deus</strong>E como responder cada uma</li>
+      <li><strong>Kit de brincadeiras</strong>Jogo da memória, labirinto e mais</li>
+      <li><strong>O que Jesus faria?</strong>16 cartas pro dia a dia</li>
+      <li><strong>Cartela de Estrelinhas</strong>Uma por bom hábito</li>
     </ol>
   </section>
 
-  <section class="bloco" style="padding-top:0">
-    <h2>Dúvidas</h2>
+  <section class="fecho" id="comprar">
+    <div class="bloco">
+      <h2>O kit completo d<span data-g></span> <span data-nome></span></h2>
+      <ul class="resumo">
+        <li><b>Vídeo do Papai Noel</b><span>Com o nome</span></li>
+        <li><b>Música de Natal</b><span>Com o nome</span></li>
+        <li><b>Carta do Papai Noel</b><span>Com o nome</span></li>
+        <li><b>Certificado dos Bonzinhos</b><span>Com o nome</span></li>
+        <li><b>365 Noites com Jesus, historinhas, perguntas e brincadeiras</b><span><s>R$ 27,90</s> Grátis</span></li>
+        <li><b>O que Jesus faria?</b><span><s>R$ 9,90</s> Grátis</span></li>
+        <li><b>Cartela de Estrelinhas</b><span><s>R$ 7,90</s> Grátis</span></li>
+      </ul>
+      <p class="conta">Só os presentes custam <b>R$ 45,70</b> separados. Hoje, com tudo:</p>
+      <div class="valor"><small>R$</small>37</div>
+      <a class="botao claro" data-comprar href="https://pay.cakto.com.br/37m7km2">Quero o kit d<span data-g></span> <span data-nome></span></a>
+      <p class="nota">Pix ou cartão. Garantia de 7 dias. Produto digital, nada chega pelo correio.</p>
+    </div>
+  </section>
+
+  <section class="cena">
+    <img loading="lazy" src="/img/assistindo.webp" alt="Criança sentada no tapete assistindo ao vídeo do Papai Noel no tablet">
+    <div><h2>Ainda hoje, na sua casa</h2><p>É só mostrar a tela e ver a reação.</p></div>
+  </section>
+
+  <section class="bloco">
+    <h2>Como você recebe</h2>
+    <ol class="passos">
+      <li><strong>Na hora:</strong> os 6 presentes chegam no seu e-mail assim que o pagamento cai.</li>
+      <li><strong>Em seguida:</strong> a gente começa a fazer o vídeo com o que você contou.</li>
+      <li><strong>Ainda hoje:</strong> vídeo, música, carta e certificado chegam no seu WhatsApp.</li>
+    </ol>
+    <h2 class="depois">Dúvidas</h2>
     <details><summary>É o Papai Noel de verdade?</summary><p>Pra criança, é. Pra você: o vídeo e a música são feitos com inteligência artificial e conferidos por gente antes do envio.</p></details>
     <details><summary>E se ele falar o nome errado?</summary><p>A gente corrige sem custo.</p></details>
     <details><summary>Tenho mais de um filho. E agora?</summary><p>É um kit por criança. Depois de comprar o primeiro, é só voltar aqui e fazer o próximo.</p></details>
     <details><summary>Tem garantia?</summary><p>Sim, 7 dias. Se não gostar, você pede o dinheiro de volta.</p></details>
-    <a class="botao" style="margin-top:28px" data-comprar href="https://pay.cakto.com.br/37m7km2">Quero o kit por R$ 37</a>
-    <button type="button" class="voltar" style="color:var(--cinza)" data-refazer>Mudar os dados da criança</button>
+    <button type="button" class="voltar" style="color:var(--cinza)" data-refazer>Mudar as respostas</button>
   </section>
   <footer>Kit do Papai Noel, por Caio Freitas. Dúvidas no WhatsApp (82) 98140-1405.<br>Os dados da criança são usados só pra fazer o kit e apagados em até 30 dias.</footer>
+  <div class="barra" hidden><p><small>Kit completo</small>R$ 37</p><a class="botao" data-comprar href="https://pay.cakto.com.br/37m7km2">Quero o kit</a></div>
 </main>
 
 <script src="/dados.js"></script>
@@ -243,6 +259,13 @@
   ['nome','idade','outra','presentes','recado','responsavel','whatsapp'].forEach(function(k){ if(d[k]) $(k).value = d[k]; });
 
   document.querySelectorAll('.quiz input,.quiz textarea').forEach(function(c){ c.oninput = function(){ c.closest('form').querySelector('.erro').hidden = true; }; });
+
+  // barra de compra: aparece depois do primeiro botão e some na caixa de preço
+  var barra = document.querySelector('.barra'), primeiro = document.querySelector('.topo .botao'), caixa = $('comprar');
+  addEventListener('scroll', function(){
+    var r = caixa.getBoundingClientRect();
+    barra.hidden = oferta.hidden || primeiro.getBoundingClientRect().bottom > 0 || (r.top < innerHeight * .8 && r.bottom > 0);
+  }, { passive: true });
 
   function prazo(){
     if(new Date() < FIM) return;

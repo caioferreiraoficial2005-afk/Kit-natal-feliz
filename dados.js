@@ -30,6 +30,16 @@ var Kit = (function(){
           idade: d.idade, conquistas: Kit.conquistas(d), jeito: Kit.jeito(d), conselho: d.conselho, presentes: d.presentes, promessa: d.promessa, recado: d.recado, checkout: !!checkout } })
       }).then(function(r){ return r.ok ? r.json() : null; }).then(function(c){ if(c){ d.codigo = c; Kit.salvar(d); } return c; }).catch(function(){ return null; });
     },
+    fala: function(d){
+      var min = function(t){ return t.charAt(0).toLocaleLowerCase('pt-BR') + t.slice(1).replace(/[.!\s]+$/, ''); };
+      var lista = function(l){ l = l.map(min); return l.length > 1 ? l.slice(0, -1).join(', ') + ' e ' + l[l.length - 1] : l[0] || ''; };
+      var c = Kit.conquistas(d).slice(0, 2), j = Kit.jeito(d).slice(0, 2), f = 'Ho, ho, ho! ' + d.nome + ', aqui é o Papai Noel! ';
+      if(c.length) f += 'Fiquei sabendo que você ' + lista(c) + '. Que orgulho! ';
+      if(j.length) f += 'E me contaram que você é ' + lista(j) + '. ';
+      f += /tudo/.test(d.promessa) ? 'Li a sua cartinha, e o seu pedido já está no meu trenó! ' : /alguns/.test(d.promessa) ? 'Li a sua cartinha e separei umas surpresas pra você! ' : 'Li a sua cartinha com muito carinho! ';
+      if(d.conselho && d.conselho !== 'Não precisa') f += 'Só um conselho: ' + min(d.conselho) + ', combinado? ';
+      return f + 'Feliz Natal, ' + d.nome + '!';
+    },
     curto: function(t){
       t = t.replace(/[.!\s]+$/, '').replace(/\s+/g, ' ');
       t = t.charAt(0).toLocaleLowerCase('pt-BR') + t.slice(1);
@@ -41,6 +51,7 @@ var Kit = (function(){
         '[data-g]': d.g || 'o',
         '[data-ele]': d.g === 'a' ? 'ela' : 'ele',
         '[data-ao]': d.g === 'a' ? 'ona' : 'ão',
+        '[data-fala]': d.nome && d.promessa ? Kit.fala(d) : '',
         '[data-conquista]': Kit.curto(Kit.conquistas(d)[0] || '')
       };
       Object.keys(por).forEach(function(s){
