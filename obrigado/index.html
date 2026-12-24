@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Falta um passo | Kit do Papai Noel</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#120b0a">
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+<section class="quiz">
+  <img src="/img/papai-noel.webp" alt="Papai Noel sentado na poltrona com uma cartinha na mão">
+  <div class="passo">
+    <h1 id="titulo">Falta um passo pro Papai Noel gravar</h1>
+    <p id="texto">Manda os dados da criança pra gente no WhatsApp. É com eles que o vídeo, a música, a carta e o certificado são feitos.</p>
+    <a class="botao" id="enviar" href="https://wa.me/5582981401405">Enviar pelo WhatsApp</a>
+    <p class="nota">Os presentes já estão no seu e-mail. O kit com o nome chega no seu WhatsApp ainda hoje.</p>
+  </div>
+</section>
+<script src="/dados.js"></script>
+<script>
+(function(){
+  var d = Kit.ler(), msg = 'Oi! Acabei de comprar o Kit do Papai Noel. O nome da criança é: ';
+  if(d.nome && d.presentes){
+    document.getElementById('titulo').textContent = 'Falta um passo pro vídeo d' + d.g + ' ' + d.nome;
+    document.getElementById('texto').textContent = 'A mensagem já está pronta com tudo o que você contou. É só apertar o botão e enviar. Assim que ela chegar, a gente começa.';
+    msg = Kit.mensagem(d);
+  }
+  document.getElementById('enviar').href = 'https://wa.me/' + Kit.whatsapp + '?text=' + encodeURIComponent(msg);
+})();
+</script>
+</body>
+</html>

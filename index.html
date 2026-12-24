@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kit do Papai Noel</title>
+<meta name="description" content="Um vídeo do Papai Noel chamando a sua criança pelo nome, com música, carta e certificado.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#120b0a">
+<meta property="og:title" content="O Papai Noel tem um recado pra sua criança">
+<meta property="og:description" content="Vídeo, música, carta e certificado com o nome dela.">
+<meta property="og:image" content="/img/compartilhar.jpg">
+<link rel="preload" as="image" href="/img/papai-noel.webp">
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+<section class="quiz" id="quiz">
+  <img src="/img/papai-noel.webp" alt="Papai Noel sentado na poltrona com uma cartinha na mão">
+
+  <div class="passo" data-passo="1">
+    <h1>O Papai Noel falando com a sua criança, pelo nome</h1>
+    <p>Um vídeo feito só pra ela, pra assistir ainda hoje.</p>
+    <p class="pergunta">O vídeo é pra um menino ou uma menina?</p>
+    <div class="escolha">
+      <button type="button" data-genero="o">Menino</button>
+      <button type="button" data-genero="a">Menina</button>
+    </div>
+  </div>
+
+  <form class="passo" data-passo="2" hidden novalidate>
+    <div class="marcador"><i class="on"></i><i class="on"></i><i></i></div>
+    <h2>Como <span data-ele></span> se chama?</h2>
+    <label for="nome">Nome, do jeito que o Papai Noel deve falar</label>
+    <input id="nome" maxlength="24" autocomplete="off" autocapitalize="words">
+    <label for="idade">Idade</label>
+    <input id="idade" inputmode="numeric" maxlength="2" autocomplete="off">
+    <p class="erro" hidden>Preenche o nome e a idade pra continuar.</p>
+    <button class="botao">Continuar</button>
+    <button type="button" class="voltar">Voltar</button>
+  </form>
+
+  <form class="passo" data-passo="3" hidden novalidate>
+    <div class="marcador"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+    <h2>O que o Papai Noel precisa saber sobre <span data-nome></span>?</h2>
+    <label for="presentes">O que <span data-ele></span> pediu de Natal</label>
+    <textarea id="presentes" maxlength="180" placeholder="Ex.: uma bicicleta e um quebra-cabeça"></textarea>
+    <label for="conquista">Uma coisa boa que <span data-ele></span> fez este ano</label>
+    <textarea id="conquista" maxlength="180" placeholder="Ex.: aprendeu a ler"></textarea>
+    <label for="promessa">O que o Papai Noel pode prometer (opcional)</label>
+    <input id="promessa" maxlength="120" autocomplete="off" placeholder="Ex.: que deixou um presente na árvore">
+    <p class="erro" hidden>Conta o pedido e a coisa boa do ano pra continuar.</p>
+    <button class="botao">Ver o kit</button>
+    <button type="button" class="voltar">Voltar</button>
+  </form>
+</section>
+
+<main id="oferta" hidden>
+  <p class="faixa" data-prazo>Pedidos até as 16h de hoje, com entrega ainda hoje</p>
+
+  <section class="bloco">
+    <h1>O Papai Noel vai mandar um recado pra <span class="nome" data-nome></span></h1>
+    <p>Chamando pelo nome, falando do que <span data-ele></span> pediu e do que fez de bom este ano.</p>
+    <div class="video">
+      <video controls playsinline preload="none" poster="/img/exemplo-capa.jpg" src="/img/exemplo-bernardo.mp4"></video>
+    </div>
+    <p class="legenda">Exemplo real: o vídeo que fizemos pro Bernardo. Aperta o play com som.</p>
+  </section>
+
+  <section class="papeis">
+    <div class="bloco">
+      <h2>E ainda chega coisa pra imprimir e guardar</h2>
+      <div class="carta">
+        <h3>Querid<span data-g></span> <span data-nome></span>,</h3>
+        <p>Recebi a sua cartinha aqui no Polo Norte e li cada palavra com muito carinho.</p>
+        <p>Fiquei sabendo de uma coisa que você fez este ano e que me deixou muito orgulhoso: <b data-conquista></b>.</p>
+        <p class="assina">Papai Noel</p>
+      </div>
+      <div class="certificado">
+        <h3>Lista dos Bonzinhos</h3>
+        <span>O Papai Noel certifica que</span>
+        <b data-nome></b>
+        <span>está na lista de 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <h2>Tudo o que <span class="nome" data-nome></span> vai ganhar</h2>
+    <ul class="lista">
+      <li><div><strong>Vídeo do Papai Noel</strong><small>Uns 30 segundos, em alta qualidade, pra mostrar no celular ou na TV.</small></div><span class="preco">Com o nome</span></li>
+      <li><div><strong>Música de Natal</strong><small>Cantada, com 1 minuto, falando d<span data-g></span> <span data-nome></span>.</small></div><span class="preco">Com o nome</span></li>
+      <li><div><strong>Carta do Papai Noel</strong><small>Pra imprimir e deixar embaixo da árvore.</small></div><span class="preco">Com o nome</span></li>
+      <li><div><strong>Certificado da Lista dos Bonzinhos</strong><small>Pra imprimir e pendurar no quarto.</small></div><span class="preco">Com o nome</span></li>
+    </ul>
+
+    <h3 class="sub">E de presente, pra depois do Natal</h3>
+    <img class="presentes" loading="lazy" src="/img/presentes.webp" alt="Baralho 365 Noites com Jesus, historinhas para colorir, 50 perguntas e kit de brincadeiras">
+    <ul class="lista">
+      <li><div><strong>365 Noites com Jesus</strong><small>Uma cartinha de oração por noite, com 30 historinhas pra colorir, 50 perguntas sobre Deus e o kit de brincadeiras.</small></div><span class="preco"><s>R$ 27,90</s>Grátis</span></li>
+      <li><div><strong>O que Jesus faria?</strong><small>16 cartas pros momentos difíceis.</small></div><span class="preco"><s>R$ 9,90</s>Grátis</span></li>
+      <li><div><strong>Cartela de Estrelinhas</strong><small>Uma estrelinha por bom hábito.</small></div><span class="preco"><s>R$ 7,90</s>Grátis</span></li>
+    </ul>
+
+    <div class="caixa">
+      <p>Só os presentes custam R$ 45,70 separados.</p>
+      <p><b style="color:#fff">O kit inteiro d<span data-g></span> <span data-nome></span>, hoje:</b></p>
+      <div class="valor"><small>R$</small>37</div>
+      <p>Pagamento único, no Pix ou no cartão.</p>
+      <a class="botao" data-comprar href="https://pay.cakto.com.br/37m7km2">Quero o kit d<span data-g></span> <span data-nome></span></a>
+      <p class="nota">Produto digital. Nada chega pelo correio.</p>
+    </div>
+  </section>
+
+  <section class="bloco" style="padding-top:0">
+    <h2>Como você recebe</h2>
+    <ol class="passos">
+      <li><strong>Na hora:</strong> os presentes chegam no seu e-mail assim que o pagamento cai.</li>
+      <li><strong>Em seguida:</strong> você confirma os dados d<span data-g></span> <span data-nome></span> com a gente pelo WhatsApp.</li>
+      <li><strong>Ainda hoje:</strong> o vídeo, a música, a carta e o certificado chegam no seu WhatsApp.</li>
+    </ol>
+  </section>
+
+  <section class="bloco" style="padding-top:0">
+    <h2>Dúvidas</h2>
+    <details><summary>É o Papai Noel de verdade?</summary><p>Pra criança, é. Pra você: o vídeo e a música são feitos com inteligência artificial e conferidos por gente antes do envio.</p></details>
+    <details><summary>E se ele falar o nome errado?</summary><p>A gente corrige sem custo.</p></details>
+    <details><summary>Tenho mais de um filho. E agora?</summary><p>É um kit por criança. Depois de comprar o primeiro, é só voltar aqui e fazer o próximo.</p></details>
+    <details><summary>Tem garantia?</summary><p>Sim, 7 dias. Se não gostar, você pede o dinheiro de volta.</p></details>
+    <a class="botao" style="margin-top:28px" data-comprar href="https://pay.cakto.com.br/37m7km2">Quero o kit por R$ 37</a>
+    <button type="button" class="voltar" style="color:var(--cinza)" data-refazer>Mudar os dados da criança</button>
+  </section>
+  <footer>Kit do Papai Noel, por Caio Freitas. Dúvidas no WhatsApp (82) 98140-1405.<br>Os dados da criança ficam só no seu aparelho até você enviar pelo WhatsApp.</footer>
+</main>
+
+<script src="/dados.js"></script>
+<script>
+(function(){
+  var FIM = new Date('2026-12-24T16:00:00-03:00');
+  var d = Kit.ler(), quiz = document.getElementById('quiz'), oferta = document.getElementById('oferta');
+  var $ = function(id){ return document.getElementById(id); };
+
+  function passo(n){
+    quiz.hidden = false; oferta.hidden = true;
+    document.querySelectorAll('[data-passo]').forEach(function(p){ p.hidden = p.dataset.passo != n; });
+    Kit.preencher(d); scrollTo(0,0);
+  }
+  function mostrarOferta(){
+    Kit.preencher(d); quiz.hidden = true; oferta.hidden = false;
+    document.title = 'Kit do Papai Noel d' + d.g + ' ' + d.nome; scrollTo(0,0);
+  }
+  document.querySelectorAll('[data-genero]').forEach(function(b){
+    b.onclick = function(){ d.g = b.dataset.genero; Kit.salvar(d); passo(2); };
+  });
+  document.querySelector('form[data-passo="2"]').onsubmit = function(e){
+    e.preventDefault();
+    var nome = $('nome').value.trim(), idade = $('idade').value.replace(/\D/g,'');
+    this.querySelector('.erro').hidden = !!(nome && idade);
+    if(!nome || !idade) return;
+    d.nome = Kit.nome(nome); d.idade = idade; Kit.salvar(d); passo(3);
+  };
+  document.querySelector('form[data-passo="3"]').onsubmit = function(e){
+    e.preventDefault();
+    d.presentes = $('presentes').value.trim(); d.conquista = $('conquista').value.trim(); d.promessa = $('promessa').value.trim();
+    var ok = d.presentes && d.conquista; this.querySelector('.erro').hidden = !!ok;
+    if(!ok) return;
+    Kit.salvar(d); mostrarOferta();
+  };
+  document.querySelectorAll('form .voltar').forEach(function(b){
+    b.onclick = function(){ passo(+b.closest('form').dataset.passo - 1); };
+  });
+  document.querySelector('[data-refazer]').onclick = function(){ passo(1); };
+  ['nome','idade','presentes','conquista','promessa'].forEach(function(k){ if(d[k]) $(k).value = d[k]; });
+
+  document.querySelectorAll('.quiz input,.quiz textarea').forEach(function(c){ c.oninput = function(){ c.closest('form').querySelector('.erro').hidden = true; }; });
+
+  function prazo(){
+    if(new Date() < FIM) return;
+    document.querySelector('[data-prazo]').textContent = 'Os pedidos de Natal foram encerrados';
+    document.querySelectorAll('[data-comprar]').forEach(function(a){
+      a.setAttribute('aria-disabled','true'); a.removeAttribute('href'); a.textContent = 'Pedidos encerrados';
+    });
+  }
+  prazo(); setInterval(prazo, 30000);
+  if(d.nome && d.conquista && location.hash === '#kit') mostrarOferta();
+})();
+</script>
+</body>
+</html>
